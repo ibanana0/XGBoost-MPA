@@ -1,6 +1,5 @@
 # IDS Research: UNSW-NB15 + XGBoost + MPA
 
-Reproduksi paper deteksi intrusi menggunakan:
 - **XGBoost** untuk seleksi fitur (42 → 19 fitur)
 - **Marine Predators Algorithm (MPA)** untuk optimasi hyperparameter
 - **5 Classifier**: ANN, Logistic Regression, kNN, SVM, Decision Tree
@@ -11,7 +10,7 @@ Reproduksi paper deteksi intrusi menggunakan:
 ## Struktur Direktori
 
 ```
-cyber-ids/
+XGBoost-MP/
 ├── README.md
 ├── requirements.txt
 ├── ids_mpa_xgboost.ipynb          # notebook utama
@@ -47,7 +46,7 @@ scaler.pkl                 # MinMaxScaler tersimpan
 ### 1. Clone / Download project
 
 ```bash
-cd cyber-ids
+cd XGBoost-MP
 ```
 
 ### 2. (Opsional) Buat virtual environment
