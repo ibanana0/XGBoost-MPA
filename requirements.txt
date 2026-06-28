@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+matplotlib
+seaborn
+scikit-learn
+xgboost
+mealpy>=3.0.0
+joblib
+ipykernel
